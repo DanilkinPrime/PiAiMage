@@ -17,10 +17,11 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install CPU PyTorch
+      - name: Install PyTorch
         run: |
           pip install --upgrade pip
           pip install torch torchvision
+
       - name: Train Model
         run: python train_gan.py
 
