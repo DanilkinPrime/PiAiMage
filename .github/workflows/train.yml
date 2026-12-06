@@ -20,8 +20,7 @@ jobs:
       - name: Install CPU PyTorch
         run: |
           pip install --upgrade pip
-          pip install torch torchvision --index-url https://pytorch.org
-
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - name: Train Model
         run: python train_gan.py
 
